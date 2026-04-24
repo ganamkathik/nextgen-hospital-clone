@@ -1,0 +1,61 @@
+/* Additional custom styles for PHS clone */
+.hero-gradient {
+    background: linear-gradient(135deg, #F8FAFC 0%, #EFF6FF 50%, #F8FAFC 100%);
+}
+
+.card-shadow {
+    box-shadow: 0px 20px 24px -4px rgba(16, 24, 40, 0.08), 0px 8px 8px -4px rgba(16, 24, 40, 0.03);
+}
+
+.card-shadow:hover {
+    box-shadow: 0px 24px 48px -12px rgba(16, 24, 40, 0.18);
+}
+
+.ngh-red {
+    color: #A71930;
+}
+
+.ngh-red-bg {
+    background-color: #A71930;
+}
+
+.ngh-yellow {
+    background-color: #FAA713;
+}
+
+.ngh-yellow-hover:hover {
+    background-color: #F77D00;
+}
+
+/* Smooth transitions */
+.transition-all {
+    transition: all 0.2s ease-in-out;
+}
+
+/* Mobile menu toggle */
+.mobile-menu {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease-out;
+}
+
+.mobile-menu.open {
+    max-height: 500px;
+}
+
+/* Mobile menu button */
+.mobile-menu-button {
+    border-radius: 0.375rem;
+    transition: background-color 0.2s;
+}
+
+.mobile-menu-button:hover {
+    background-color: #f3f4f6;
+}
+
+/* Ensure mobile menu is hidden on large screens */
+@media (min-width: 1024px) {
+    .mobile-menu {
+        display: none !important;
+    }
+}
